@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.snappy-dry-run/
+test-results/
+playwright-report/
+get-snappy.log
+next-env.d.ts
